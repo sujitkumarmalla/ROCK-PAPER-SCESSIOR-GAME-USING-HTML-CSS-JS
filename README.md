@@ -55,7 +55,7 @@ Same choices = Draw
 
 This project is open source and free to use.
 
-👨‍💻 Developed by Your Name
+👨‍💻 Developed by sujit kumar malla
 
 
 ---
